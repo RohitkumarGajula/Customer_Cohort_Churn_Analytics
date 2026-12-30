@@ -42,7 +42,6 @@ The project uses the **Telco Customer Churn Dataset**, containing:
 
 ## Project Files
 
-```text
 Customer_Cohort_Churn_Analytics/
 │
 ├── Customer_Churn_Analysis.ipynb
